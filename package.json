@@ -1,0 +1,48 @@
+{
+  "name": "truthlens-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TruthLens AI - AI & ML-Powered News Bias & Transparency Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "seed": "tsx supabase/seed/run-seed.ts",
+    "ingest": "tsx jobs/newsIngestionJob.ts",
+    "digest": "tsx jobs/dailyDigestJob.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "0.5.1",
+    "@supabase/supabase-js": "2.45.4",
+    "class-variance-authority": "0.7.0",
+    "clsx": "2.1.1",
+    "date-fns": "3.6.0",
+    "lucide-react": "0.428.0",
+    "next": "^14.2.35",
+    "openai": "4.56.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.12.7",
+    "resend": "4.0.0",
+    "rss-parser": "3.13.0",
+    "tailwind-merge": "2.5.2",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.15",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.20",
+    "dotenv": "16.4.5",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.5",
+    "postcss": "8.4.41",
+    "tailwindcss": "3.4.9",
+    "tsx": "4.16.5",
+    "typescript": "5.5.4",
+    "vitest": "2.0.5"
+  }
+}
